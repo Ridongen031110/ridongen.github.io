@@ -1,5 +1,5 @@
 ---
-title: "Linear Algebraic Group (Updating)"
+title: "Linear Algebraic Group"
 excerpt: "Given by Miaofen Chen in Fudan University in 2026 Fall."
 collection: notes
 ---

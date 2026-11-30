@@ -36,4 +36,5 @@ collection: seminars
 | November 3, 2026 | Donghao Li | 4.1.B, 4.3.A | [pdf](http://ridongen031110.github.io/ridongen.github.io/files/Lazarsfeld/PoAG_41_43A.pdf) |
 | November 10, 2026 | Zexu Jiang | 4.3, 4.4 |  |
 | November 17, 2026 | Yu Yang | 9.1, 9.2 |  |
+| November 24, 2026 | Sheng Liu | 9.4 | [pdf](http://ridongen031110.github.io/ridongen.github.io/files/Lazarsfeld/PoAG_94.pdf) |
 
